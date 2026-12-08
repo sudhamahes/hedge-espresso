@@ -4,19 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ══ DOMAIN & INDEXING ════════════════════════════════════════════════
-     hedgeespresso.com.au is printed on the café's own menus, but as of
-     this build it does NOT resolve — NXDOMAIN, meaning no DNS records at
-     all (not www, not mail). Anyone typing it off the menu gets an error
-     page. Confirm who holds the registration BEFORE launch.
+<!-- ══ MENU ═══════════════════════════════════════════════════════════════
+     Prices here match the café's printed menu of December 2026, which
+     carries hedgeespresso.com.au on the kids' page.
 
-     The domain appears in exactly these places:
-       index.html    canonical · og:url · footer text · schema "url"
-       gallery.html  canonical · og:url · footer text
-     Change all of them together if the domain turns out to be different.
-
-     The robots tag below keeps this demo out of Google, so it can't get
-     indexed in place of the real site. DELETE IT AT LAUNCH.
+     The JSON-LD Menu block below is GENERATED from the visible markup
+     further down this file — do not hand-edit it. Change a price in the
+     list, then regenerate, so the two can never disagree.
      ═════════════════════════════════════════════════════════════════════ -->
 <title>Menu | Hedge Espresso, Café in Salisbury Brisbane</title>
 <meta name="description" content="The full Hedge Espresso menu — specialty coffee, breakfast until 11, lunch from 11, cakes and a kids menu. Salisbury, Brisbane.">
@@ -80,7 +74,7 @@
           "description": "Our house espresso, poured properly.",
           "offers": {
             "@type": "Offer",
-            "price": "5.00",
+            "price": "5.25",
             "priceCurrency": "AUD"
           }
         },
@@ -90,7 +84,7 @@
           "description": "Espresso over hot water. Nothing else in it.",
           "offers": {
             "@type": "Offer",
-            "price": "5.25",
+            "price": "5.50",
             "priceCurrency": "AUD"
           }
         },
@@ -99,7 +93,7 @@
           "name": "Short black / espresso",
           "offers": {
             "@type": "Offer",
-            "price": "4.00",
+            "price": "4.25",
             "priceCurrency": "AUD"
           }
         },
@@ -108,7 +102,7 @@
           "name": "Piccolo",
           "offers": {
             "@type": "Offer",
-            "price": "4.25",
+            "price": "4.50",
             "priceCurrency": "AUD"
           }
         },
@@ -117,7 +111,7 @@
           "name": "Short macchiato",
           "offers": {
             "@type": "Offer",
-            "price": "4.25",
+            "price": "4.50",
             "priceCurrency": "AUD"
           }
         },
@@ -126,7 +120,7 @@
           "name": "Long macchiato",
           "offers": {
             "@type": "Offer",
-            "price": "4.85",
+            "price": "5.10",
             "priceCurrency": "AUD"
           }
         },
@@ -135,7 +129,7 @@
           "name": "Chai, turmeric or matcha latte, or mocha",
           "offers": {
             "@type": "Offer",
-            "price": "5.50",
+            "price": "5.75",
             "priceCurrency": "AUD"
           }
         },
@@ -145,7 +139,7 @@
           "description": "With a marshmallow.",
           "offers": {
             "@type": "Offer",
-            "price": "5.00",
+            "price": "5.25",
             "priceCurrency": "AUD"
           }
         },
@@ -155,13 +149,18 @@
           "description": "English breakfast, Earl Grey, green, peppermint, lemongrass & ginger, chai or camomile.",
           "offers": {
             "@type": "Offer",
-            "price": "5.50",
+            "price": "5.75",
             "priceCurrency": "AUD"
           }
         },
         {
           "@type": "MenuItem",
-          "name": "Extra coffee shot"
+          "name": "Extra coffee shot",
+          "offers": {
+            "@type": "Offer",
+            "price": "0.60",
+            "priceCurrency": "AUD"
+          }
         },
         {
           "@type": "MenuItem",
@@ -184,7 +183,7 @@
           "description": "Cold pressed coffee, with water or with your choice of milk.",
           "offers": {
             "@type": "Offer",
-            "price": "5.75",
+            "price": "6.00",
             "priceCurrency": "AUD"
           }
         },
@@ -249,10 +248,10 @@
         },
         {
           "@type": "MenuItem",
-          "name": "Emma & Tom’s juices",
+          "name": "Hedge juices",
           "offers": {
             "@type": "Offer",
-            "price": "6.00",
+            "price": "6.50",
             "priceCurrency": "AUD"
           }
         },
@@ -262,6 +261,34 @@
           "offers": {
             "@type": "Offer",
             "price": "3.00",
+            "priceCurrency": "AUD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Strawberry refresher",
+          "description": "Sparkling strawberry with mint and lime.",
+          "offers": {
+            "@type": "Offer",
+            "price": "7.50",
+            "priceCurrency": "AUD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Bundaberg brewed drinks",
+          "offers": {
+            "@type": "Offer",
+            "price": "6.00",
+            "priceCurrency": "AUD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Coconut water",
+          "offers": {
+            "@type": "Offer",
+            "price": "6.00",
             "priceCurrency": "AUD"
           }
         },
@@ -299,11 +326,12 @@
           "description": "With zesty crème fraîche, poached egg, grilled halloumi and watercress.",
           "offers": {
             "@type": "Offer",
-            "price": "19.50",
+            "price": "20.00",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -317,20 +345,22 @@
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
           "@type": "MenuItem",
           "name": "Hedge fully loaded",
-          "description": "Two poached eggs on sourdough with bacon, pork sausage, baked beans, tomato, hash brown, halloumi, spinach and tasty relish.",
+          "description": "Two poached eggs on sourdough with bacon, pork sausage, avocado, tomato, hash brown, halloumi, spinach and tasty relish.",
           "offers": {
             "@type": "Offer",
             "price": "27.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -344,16 +374,17 @@
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
           "@type": "MenuItem",
-          "name": "Diablo eggs",
-          "description": "Baked beans on a bed of spinach on Turkish toast, topped with two poached eggs, hollandaise and hot sauce.",
+          "name": "Creamy garlic mushrooms",
+          "description": "Creamy garlic mushrooms on sourdough toast with sautéed spinach and a poached egg.",
           "offers": {
             "@type": "Offer",
-            "price": "22.00",
+            "price": "19.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
@@ -380,7 +411,8 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -393,7 +425,23 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Summer chia bowl",
+          "description": "Chia seed pudding topped with fresh seasonal fruit.",
+          "offers": {
+            "@type": "Offer",
+            "price": "17.50",
+            "priceCurrency": "AUD"
+          },
+          "suitableForDiet": [
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
@@ -402,12 +450,13 @@
           "description": "Toasted granola, coconut, almonds, berries, banana and orange.",
           "offers": {
             "@type": "Offer",
-            "price": "18.00",
+            "price": "18.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
@@ -416,22 +465,9 @@
           "description": "With maple syrup, fresh strawberries and vanilla bean ice cream.",
           "offers": {
             "@type": "Offer",
-            "price": "17.00",
+            "price": "18.00",
             "priceCurrency": "AUD"
           }
-        },
-        {
-          "@type": "MenuItem",
-          "name": "Hedge bircher muesli",
-          "description": "Muesli soaked overnight with dried fruit and nuts, topped with seasonal fruit.",
-          "offers": {
-            "@type": "Offer",
-            "price": "16.50",
-            "priceCurrency": "AUD"
-          },
-          "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
-          ]
         },
         {
           "@type": "MenuItem",
@@ -439,7 +475,7 @@
           "description": "Greek style yoghurt with fruit and granola.",
           "offers": {
             "@type": "Offer",
-            "price": "15.50",
+            "price": "16.00",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
@@ -454,7 +490,10 @@
             "@type": "Offer",
             "price": "8.50",
             "priceCurrency": "AUD"
-          }
+          },
+          "suitableForDiet": [
+            "https://schema.org/LowLactoseDiet"
+          ]
         },
         {
           "@type": "MenuItem",
@@ -466,7 +505,8 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         }
       ]
@@ -481,11 +521,12 @@
           "description": "Chicken skewers served with Greek salad, chips and a side of dipping sauce.",
           "offers": {
             "@type": "Offer",
-            "price": "23.00",
+            "price": "23.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -498,7 +539,8 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -511,16 +553,27 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
           "@type": "MenuItem",
-          "name": "Hedge beef burger",
-          "description": "House made beef patty on a toasted milk bun with mesclun, tomato, onion, chips and ranch dressing.",
+          "name": "Hedge chicken burger",
+          "description": "Fried chicken schnitzel with smashed avocado, bacon, cheese and mesclun on a toasted milk bun, served with chips and ranch sauce.",
           "offers": {
             "@type": "Offer",
-            "price": "21.00",
+            "price": "24.00",
+            "priceCurrency": "AUD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Hedge beef burger",
+          "description": "House made beef patty on a toasted milk bun with mesclun and tomato, served with chips and ranch sauce.",
+          "offers": {
+            "@type": "Offer",
+            "price": "21.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
@@ -530,7 +583,7 @@
         {
           "@type": "MenuItem",
           "name": "Toasted chicken and bacon wrap",
-          "description": "Served with chips.",
+          "description": "Served with chips and ranch sauce.",
           "offers": {
             "@type": "Offer",
             "price": "20.00",
@@ -548,18 +601,22 @@
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
           "@type": "MenuItem",
           "name": "Acai bowl",
-          "description": "Toasted granola, coconut, almonds, berries, banana and orange.",
+          "description": "Toasted granola, coconut, almonds, strawberries, banana and orange.",
           "offers": {
             "@type": "Offer",
-            "price": "18.00",
+            "price": "18.50",
             "priceCurrency": "AUD"
-          }
+          },
+          "suitableForDiet": [
+            "https://schema.org/LowLactoseDiet"
+          ]
         },
         {
           "@type": "MenuItem",
@@ -567,12 +624,13 @@
           "description": "Roasted pumpkin paired with crunchy cashews, creamy feta and a fresh mesclun mix, finished with balsamic dressing.",
           "offers": {
             "@type": "Offer",
-            "price": "17.00",
+            "price": "18.00",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
@@ -585,7 +643,8 @@
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -620,7 +679,7 @@
           "description": "With maple syrup, fresh strawberries and vanilla bean ice cream.",
           "offers": {
             "@type": "Offer",
-            "price": "17.00",
+            "price": "18.00",
             "priceCurrency": "AUD"
           }
         }
@@ -636,11 +695,12 @@
           "description": "Poached, scrambled or fried.",
           "offers": {
             "@type": "Offer",
-            "price": "8.50",
+            "price": "9.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -649,7 +709,7 @@
           "description": "With maple syrup, strawberries and ice cream.",
           "offers": {
             "@type": "Offer",
-            "price": "9.00",
+            "price": "9.50",
             "priceCurrency": "AUD"
           }
         },
@@ -663,7 +723,8 @@
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
@@ -703,11 +764,12 @@
           "description": "Poached, scrambled or fried.",
           "offers": {
             "@type": "Offer",
-            "price": "8.50",
+            "price": "9.50",
             "priceCurrency": "AUD"
           },
           "suitableForDiet": [
-            "https://schema.org/GlutenFreeDiet"
+            "https://schema.org/GlutenFreeDiet",
+            "https://schema.org/LowLactoseDiet"
           ]
         },
         {
@@ -720,7 +782,8 @@
           },
           "suitableForDiet": [
             "https://schema.org/GlutenFreeDiet",
-            "https://schema.org/VegetarianDiet"
+            "https://schema.org/LowLactoseDiet",
+            "https://schema.org/VeganDiet"
           ]
         },
         {
@@ -729,7 +792,7 @@
           "description": "With maple syrup, strawberries and ice cream.",
           "offers": {
             "@type": "Offer",
-            "price": "9.00",
+            "price": "9.50",
             "priceCurrency": "AUD"
           }
         },
@@ -825,62 +888,62 @@
 
         <li class="menu-item">
           <span class="name">Flat white, cappuccino or latte <span class="fav">Local favourite</span></span>
-          <span class="price from">from $5.00</span>
+          <span class="price from">from $5.25</span>
           <p class="desc">Our house espresso, poured properly.</p>
           <ul class="variants">
-            <li>small <b>$5.00</b></li><li>medium <b>$5.75</b></li><li>large <b>$6.50</b></li>
+            <li>small <b>$5.25</b></li><li>medium <b>$6.00</b></li><li>large <b>$6.75</b></li>
           </ul>
         </li>
 
         <li class="menu-item">
           <span class="name">Long black</span>
-          <span class="price from">from $5.25</span>
+          <span class="price from">from $5.50</span>
           <p class="desc">Espresso over hot water. Nothing else in it.</p>
           <ul class="variants">
-            <li>small &amp; medium <b>$5.25</b></li><li>large <b>$5.85</b></li>
+            <li>small &amp; medium <b>$5.50</b></li><li>large <b>$6.10</b></li>
           </ul>
         </li>
 
         <li class="menu-item">
           <span class="name">Short black / espresso</span>
-          <span class="price">$4.00</span>
+          <span class="price">$4.25</span>
         </li>
 
         <li class="menu-item">
           <span class="name">Piccolo</span>
-          <span class="price">$4.25</span>
+          <span class="price">$4.50</span>
         </li>
 
         <li class="menu-item">
           <span class="name">Short macchiato</span>
-          <span class="price">$4.25</span>
+          <span class="price">$4.50</span>
         </li>
 
         <li class="menu-item">
           <span class="name">Long macchiato</span>
-          <span class="price">$4.85</span>
+          <span class="price">$5.10</span>
         </li>
 
         <li class="menu-item">
           <span class="name">Chai, turmeric or matcha latte, or mocha</span>
-          <span class="price from">from $5.50</span>
+          <span class="price from">from $5.75</span>
           <ul class="variants">
-            <li>small <b>$5.50</b></li><li>medium <b>$6.25</b></li><li>large <b>$7.00</b></li>
+            <li>small <b>$5.75</b></li><li>medium <b>$6.50</b></li><li>large <b>$7.25</b></li>
           </ul>
         </li>
 
         <li class="menu-item">
           <span class="name">Hot chocolate</span>
-          <span class="price from">from $5.00</span>
+          <span class="price from">from $5.25</span>
           <p class="desc">With a marshmallow.</p>
           <ul class="variants">
-            <li>small <b>$5.00</b></li><li>medium <b>$5.75</b></li><li>large <b>$6.50</b></li>
+            <li>small <b>$5.25</b></li><li>medium <b>$6.00</b></li><li>large <b>$6.75</b></li>
           </ul>
         </li>
 
         <li class="menu-item">
           <span class="name">Tea</span>
-          <span class="price">$5.50</span>
+          <span class="price">$5.75</span>
           <p class="desc">English breakfast, Earl Grey, green, peppermint, lemongrass &amp; ginger, chai or camomile.</p>
         </li>
 
@@ -911,10 +974,10 @@
 
         <li class="menu-item">
           <span class="name">Cold brew</span>
-          <span class="price from">from $5.75</span>
+          <span class="price from">from $6.00</span>
           <p class="desc">Cold pressed coffee, with water or with your choice of milk.</p>
           <ul class="variants">
-            <li>with water <b>$5.75</b></li><li>with milk <b>$6.75</b></li>
+            <li>with water <b>$6.00</b></li><li>with milk <b>$6.75</b></li>
           </ul>
         </li>
 
@@ -954,13 +1017,29 @@
         </li>
 
         <li class="menu-item">
-          <span class="name">Emma &amp; Tom&rsquo;s juices</span>
-          <span class="price">$6.00</span>
+          <span class="name">Hedge juices</span>
+          <span class="price">$6.50</span>
         </li>
 
         <li class="menu-item">
           <span class="name">Soft drink</span>
           <span class="price">$3.00</span>
+        </li>
+
+        <li class="menu-item">
+          <span class="name">Strawberry refresher</span>
+          <span class="price">$7.50</span>
+          <p class="desc">Sparkling strawberry with mint and lime.</p>
+        </li>
+
+        <li class="menu-item">
+          <span class="name">Bundaberg brewed drinks</span>
+          <span class="price">$6.00</span>
+        </li>
+
+        <li class="menu-item">
+          <span class="name">Coconut water</span>
+          <span class="price">$6.00</span>
         </li>
 
         <li class="menu-item">
@@ -990,9 +1069,8 @@
 
         <li class="menu-item">
           <span class="name">Corn &amp; zucchini fritter <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span></span></span>
-          <span class="price">$19.50</span>
+          <span class="price">$20.00</span>
           <p class="desc">With zesty cr&egrave;me fra&icirc;che, poached egg, grilled halloumi and watercress.</p>
-          <ul class="variants"><li>add bacon <b>$25.50</b></li></ul>
         </li>
 
         <li class="menu-item">
@@ -1004,7 +1082,7 @@
         <li class="menu-item">
           <span class="name">Hedge fully loaded <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span></span></span>
           <span class="price">$27.50</span>
-          <p class="desc">Two poached eggs on sourdough with bacon, pork sausage, baked beans, tomato, hash brown, halloumi, spinach and tasty relish.</p>
+          <p class="desc">Two poached eggs on sourdough with bacon, pork sausage, avocado, tomato, hash brown, halloumi, spinach and tasty relish.</p>
         </li>
 
         <li class="menu-item">
@@ -1014,9 +1092,9 @@
         </li>
 
         <li class="menu-item">
-          <span class="name">Diablo eggs <span class="diet"><span class="dbadge">GF</span></span></span>
-          <span class="price">$22.00</span>
-          <p class="desc">Baked beans on a bed of spinach on Turkish toast, topped with two poached eggs, hollandaise and hot sauce.</p>
+          <span class="name">Creamy garlic mushrooms <span class="diet"><span class="dbadge">GF</span></span></span>
+          <span class="price">$19.50</span>
+          <p class="desc">Creamy garlic mushrooms on sourdough toast with saut&eacute;ed spinach and a poached egg.</p>
         </li>
 
         <li class="menu-item">
@@ -1039,26 +1117,26 @@
         </li>
 
         <li class="menu-item">
+          <span class="name">Summer chia bowl <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span><span class="dbadge">V</span></span></span>
+          <span class="price">$17.50</span>
+          <p class="desc">Chia seed pudding topped with fresh seasonal fruit.</p>
+        </li>
+
+        <li class="menu-item">
           <span class="name">Acai bowl <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span><span class="dbadge">V</span></span></span>
-          <span class="price">$18.00</span>
+          <span class="price">$18.50</span>
           <p class="desc">Toasted granola, coconut, almonds, berries, banana and orange.</p>
         </li>
 
         <li class="menu-item">
           <span class="name">Waffles</span>
-          <span class="price">$17.00</span>
+          <span class="price">$18.00</span>
           <p class="desc">With maple syrup, fresh strawberries and vanilla bean ice cream.</p>
         </li>
 
         <li class="menu-item">
-          <span class="name">Hedge bircher muesli <span class="diet"><span class="dbadge">GF</span></span></span>
-          <span class="price">$16.50</span>
-          <p class="desc">Muesli soaked overnight with dried fruit and nuts, topped with seasonal fruit.</p>
-        </li>
-
-        <li class="menu-item">
           <span class="name">Yoghurt bowl <span class="diet"><span class="dbadge">GF</span></span></span>
-          <span class="price">$15.50</span>
+          <span class="price">$16.00</span>
           <p class="desc">Greek style yoghurt with fruit and granola.</p>
         </li>
 
@@ -1078,15 +1156,15 @@
 
       <p class="menu-sub">Breakfast sides</p>
       <ul class="sidegrid">
-        <li>Hash brown <span class="dots"></span><span class="p">$2.50</span></li>
-        <li>Egg <span class="dots"></span><span class="p">$2.75</span></li>
+        <li>Eggs x1 <span class="dots"></span><span class="p">$2.75</span></li>
         <li>Spinach <span class="dots"></span><span class="p">$3.00</span></li>
+        <li>Hash brown <span class="dots"></span><span class="p">$3.00</span></li>
         <li>Grilled tomato <span class="dots"></span><span class="p">$3.50</span></li>
-        <li>Baked beans <span class="dots"></span><span class="p">$5.00</span></li>
-        <li>Two eggs <span class="dots"></span><span class="p">$5.50</span></li>
+        <li>Saut&eacute;ed garlic mushrooms <span class="dots"></span><span class="p">$5.00</span></li>
+        <li>Eggs x2 <span class="dots"></span><span class="p">$5.50</span></li>
         <li>Avocado <span class="dots"></span><span class="p">$5.50</span></li>
         <li>Bacon <span class="dots"></span><span class="p">$6.00</span></li>
-        <li>Pork sausages <span class="dots"></span><span class="p">$6.00</span></li>
+        <li>Sausages <span class="dots"></span><span class="p">$6.00</span></li>
         <li>Halloumi <span class="dots"></span><span class="p">$6.50</span></li>
         <li>Smoked salmon <span class="dots"></span><span class="p">$7.00</span></li>
         <li>Savoury mince <span class="dots"></span><span class="p">$7.50</span></li>
@@ -1100,7 +1178,7 @@
 
         <li class="menu-item">
           <span class="name">George&rsquo;s chicken souvlaki <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span></span></span>
-          <span class="price">$23.00</span>
+          <span class="price">$23.50</span>
           <p class="desc">Chicken skewers served with Greek salad, chips and a side of dipping sauce.</p>
         </li>
 
@@ -1117,16 +1195,21 @@
         </li>
 
         <li class="menu-item">
+          <span class="name">Hedge chicken burger</span>
+          <span class="price">$24.00</span>
+          <p class="desc">Fried chicken schnitzel with smashed avocado, bacon, cheese and mesclun on a toasted milk bun, served with chips and ranch sauce.</p>
+        </li>
+
+        <li class="menu-item">
           <span class="name">Hedge beef burger <span class="diet"><span class="dbadge">GF</span></span></span>
-          <span class="price">$21.00</span>
-          <p class="desc">House made beef patty on a toasted milk bun with mesclun, tomato, onion, chips and ranch dressing.</p>
-          <ul class="variants"><li>add bacon <b>$24.00</b></li></ul>
+          <span class="price">$21.50</span>
+          <p class="desc">House made beef patty on a toasted milk bun with mesclun and tomato, served with chips and ranch sauce.</p>
         </li>
 
         <li class="menu-item">
           <span class="name">Toasted chicken and bacon wrap</span>
           <span class="price">$20.00</span>
-          <p class="desc">Served with chips.</p>
+          <p class="desc">Served with chips and ranch sauce.</p>
         </li>
 
         <li class="menu-item">
@@ -1137,15 +1220,15 @@
 
         <li class="menu-item">
           <span class="name">Acai bowl <span class="diet"><span class="dbadge">DF</span></span></span>
-          <span class="price">$18.00</span>
-          <p class="desc">Toasted granola, coconut, almonds, berries, banana and orange.</p>
+          <span class="price">$18.50</span>
+          <p class="desc">Toasted granola, coconut, almonds, strawberries, banana and orange.</p>
         </li>
 
         <li class="menu-item">
           <span class="name">Roasted pumpkin salad <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span><span class="dbadge">V</span></span></span>
-          <span class="price">$17.00</span>
+          <span class="price">$18.00</span>
           <p class="desc">Roasted pumpkin paired with crunchy cashews, creamy feta and a fresh mesclun mix, finished with balsamic dressing.</p>
-          <ul class="variants"><li>add chicken <b>$21.50</b></li></ul>
+          <ul class="variants"><li>add chicken <b>$23.00</b></li></ul>
         </li>
 
         <li class="menu-item">
@@ -1167,6 +1250,16 @@
           <p class="desc">Fresh every day. Ask our team or check the specials board.</p>
         </li>
 
+      </ul>
+
+      <p class="menu-sub">Burger add-ons</p>
+      <ul class="sidegrid">
+        <li>Cheese <span class="dots"></span><span class="p">$1.50</span></li>
+        <li>Pineapple <span class="dots"></span><span class="p">$1.50</span></li>
+        <li>Beetroot <span class="dots"></span><span class="p">$1.50</span></li>
+        <li>Fried egg <span class="dots"></span><span class="p">$2.75</span></li>
+        <li>Bacon <span class="dots"></span><span class="p">$3.00</span></li>
+        <li>Avocado <span class="dots"></span><span class="p">$3.50</span></li>
       </ul>
 
       <p class="menu-sub">Lunch sides</p>
@@ -1192,7 +1285,7 @@
 
         <li class="menu-item">
           <span class="name">Waffles</span>
-          <span class="price">$17.00</span>
+          <span class="price">$18.00</span>
           <p class="desc">With maple syrup, fresh strawberries and vanilla bean ice cream.</p>
         </li>
 
@@ -1207,13 +1300,13 @@
       <ul class="menu-list">
         <li class="menu-item">
           <span class="name">Eggs on toast <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span></span></span>
-          <span class="price">$8.50</span>
+          <span class="price">$9.50</span>
           <p class="desc">Poached, scrambled or fried.</p>
-          <ul class="variants"><li>add bacon <b>$11.50</b></li></ul>
+          <ul class="variants"><li>add bacon <b>$12.50</b></li><li>add sausage <b>$12.50</b></li></ul>
         </li>
         <li class="menu-item">
           <span class="name">Waffle</span>
-          <span class="price">$9.00</span>
+          <span class="price">$9.50</span>
           <p class="desc">With maple syrup, strawberries and ice cream.</p>
         </li>
         <li class="menu-item">
@@ -1239,9 +1332,9 @@
         </li>
         <li class="menu-item">
           <span class="name">Eggs on toast <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span></span></span>
-          <span class="price">$8.50</span>
+          <span class="price">$9.50</span>
           <p class="desc">Poached, scrambled or fried.</p>
-          <ul class="variants"><li>add bacon <b>$11.50</b></li></ul>
+          <ul class="variants"><li>add bacon <b>$12.50</b></li></ul>
         </li>
         <li class="menu-item">
           <span class="name">Fresh avocado on toast <span class="diet"><span class="dbadge">GF</span><span class="dbadge">DF</span><span class="dbadge">V</span></span></span>
@@ -1249,7 +1342,7 @@
         </li>
         <li class="menu-item">
           <span class="name">Waffle</span>
-          <span class="price">$9.00</span>
+          <span class="price">$9.50</span>
           <p class="desc">With maple syrup, strawberries and ice cream.</p>
         </li>
       </ul>
